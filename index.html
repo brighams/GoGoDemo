@@ -18,42 +18,20 @@
     <main class="screen-area">
       <section class="view active" id="homeView" aria-label="Main menu">
         <div class="menu-grid">
-          <button class="menu-btn activities-tone activities-home-btn" type="button" data-open="activitiesView" aria-label="Open Activities" data-tooltip-title="Activities" data-tooltip-body="Feature idea placeholder: show the full day plan, highlight what is next, and keep a simple live countdown to stay on schedule.">
-            <div class="activities-home-face">
-              <span class="activities-home-label">Activities</span>
-              <span class="activities-home-date" id="activitiesButtonDate">04-15-2026</span>
-              <span class="activities-home-time" id="activitiesButtonTime">9:41 AM</span>
-            </div>
-          </button>
-
-          <button class="menu-btn phone-tone" type="button" data-open="phoneView" aria-label="Open Phone" data-tooltip-title="Phone" data-tooltip-body="Feature idea placeholder: one-tap calling for trusted contacts with extra-large controls and minimal steps.">
+          <button class="menu-btn activities-tone" type="button" data-open="activitiesView" aria-label="Open Activities" data-tooltip-title="Activities" data-tooltip-body="show the full day plan, highlight what is next, and keep a simple live countdown to stay on schedule.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
+              <rect x="10" y="12" width="44" height="40" rx="7"/>
+              <line x1="10" y1="24" x2="54" y2="24"/>
+              <line x1="21" y1="10" x2="21" y2="18"/>
+              <line x1="43" y1="10" x2="43" y2="18"/>
+              <circle cx="32" cy="39" r="9"/>
+              <line x1="32" y1="39" x2="32" y2="34"/>
+              <line x1="32" y1="39" x2="36" y2="42"/>
             </svg>
-            <span>Talk</span>
+            <span>Activities</span>
           </button>
 
-          <button class="menu-btn text-tone" type="button" data-open="textView" aria-label="Open Text" data-tooltip-title="Text" data-tooltip-body="Feature idea placeholder: clear, short message threads with a very simple compose flow and readable conversation bubbles.">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M10 14h44c4 0 8 4 8 8v22c0 5-4 8-8 8H28L12 62V52h-2c-4 0-8-3-8-8V22c0-4 4-8 8-8z"/>
-              <line x1="16" y1="26" x2="48" y2="26"/>
-              <line x1="16" y1="34" x2="44" y2="34"/>
-              <line x1="16" y1="42" x2="36" y2="42"/>
-            </svg>
-            <span>Message</span>
-          </button>
-
-          <button class="menu-btn camera-tone" type="button" data-open="cameraView" aria-label="Open Camera" data-tooltip-title="Camera" data-tooltip-body="Feature idea placeholder: quick photo capture mode with a large shutter and distraction-free framing.">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <rect x="6" y="18" width="52" height="34" rx="6"/>
-              <path d="M20 18l4-8h16l4 8"/>
-              <circle cx="32" cy="35" r="11"/>
-              <circle cx="32" cy="35" r="4"/>
-            </svg>
-            <span>Camera</span>
-          </button>
-
-          <button class="menu-btn transport-tone" type="button" data-open="transportView" aria-label="Open Transportation" data-tooltip-title="Transportation" data-tooltip-body="Feature idea placeholder: surface only the nearest ride options and the soonest arrival times for easier decisions.">
+          <button class="menu-btn transport-tone" type="button" data-open="transportView" aria-label="Open Transportation" data-tooltip-title="Transportation" data-tooltip-body="surface only the nearest ride options and the soonest arrival times for easier decisions.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
               <rect x="10" y="10" width="44" height="34" rx="7"/>
               <rect x="16" y="16" width="12" height="9"/>
@@ -65,7 +43,34 @@
             <span>Transportation</span>
           </button>
 
-          <button class="menu-btn help-tone" type="button" data-open="helpView" aria-label="Open Help" data-tooltip-title="Help" data-tooltip-body="Feature idea placeholder: split support into family contact and emergency response so users can act fast with confidence.">
+          <button class="menu-btn phone-tone" type="button" data-open="phoneView" aria-label="Open Phone" data-tooltip-title="Phone" data-tooltip-body="one-tap calling for trusted contacts with extra-large controls and minimal steps. Nextel like Walkie Talkie mode available for family.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
+            </svg>
+            <span>Talk</span>
+          </button>
+
+          <button class="menu-btn text-tone" type="button" data-open="textView" aria-label="Open Text" data-tooltip-title="Text" data-tooltip-body="clear, short message threads with a very simple compose flow and readable conversation bubbles.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M10 14h44c4 0 8 4 8 8v22c0 5-4 8-8 8H28L12 62V52h-2c-4 0-8-3-8-8V22c0-4 4-8 8-8z"/>
+              <line x1="16" y1="26" x2="48" y2="26"/>
+              <line x1="16" y1="34" x2="44" y2="34"/>
+              <line x1="16" y1="42" x2="36" y2="42"/>
+            </svg>
+            <span>Message</span>
+          </button>
+
+          <button class="menu-btn camera-tone" type="button" data-open="cameraView" aria-label="Open Camera" data-tooltip-title="Camera" data-tooltip-body="quick photo capture mode with a large shutter and distraction-free framing.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="6" y="18" width="52" height="34" rx="6"/>
+              <path d="M20 18l4-8h16l4 8"/>
+              <circle cx="32" cy="35" r="11"/>
+              <circle cx="32" cy="35" r="4"/>
+            </svg>
+            <span>Camera</span>
+          </button>
+
+          <button class="menu-btn help-tone" type="button" data-open="helpView" aria-label="Open Help" data-tooltip-title="Help" data-tooltip-body="split support into family contact and emergency response so users can act fast with confidence.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
               <circle cx="32" cy="32" r="24"/>
               <circle cx="32" cy="47" r="2"/>
@@ -79,13 +84,18 @@
       </section>
 
       <section class="view feature-view" id="phoneView" aria-label="Phone screen">
-        <h1 class="feature-title">Make Phone Call</h1>
+        <h1 class="feature-title phone-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
+          </svg>
+          <span>Phone</span>
+        </h1>
         <div class="feature-body">
           <ul class="contact-list">
-            <li><span>Wife</span><button type="button" class="mini-call" data-call="Wife">Call</button></li>
-            <li><span>Son</span><button type="button" class="mini-call" data-call="Son">Call</button></li>
-            <li><span>Daughter</span><button type="button" class="mini-call" data-call="Daughter">Call</button></li>
-            <li><span>Friend</span><button type="button" class="mini-call" data-call="Daughter">Call</button></li>
+            <li><span>Wife</span><button type="button" class="mini-call" data-call="Wife">Talk</button></li>
+            <li><span>Son</span><button type="button" class="mini-call" data-call="Son">Talk</button></li>
+            <li><span>Daughter</span><button type="button" class="mini-call" data-call="Daughter">Talk</button></li>
+            <li><span>Friend</span><button type="button" class="mini-call" data-call="Friend">Call</button></li>
             <li><span>Doctor</span><button type="button" class="mini-call" data-call="Doctor">Call</button></li>
           </ul>
         </div>
@@ -93,11 +103,18 @@
       </section>
 
       <section class="view feature-view" id="textView" aria-label="Text screen">
-        <h1 class="feature-title">Text Messages</h1>
+        <h1 class="feature-title text-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M10 14h44c4 0 8 4 8 8v22c0 5-4 8-8 8H28L12 62V52h-2c-4 0-8-3-8-8V22c0-4 4-8 8-8z"/>
+            <line x1="16" y1="26" x2="48" y2="26"/>
+            <line x1="16" y1="34" x2="44" y2="34"/>
+            <line x1="16" y1="42" x2="36" y2="42"/>
+          </svg>
+          <span>Text</span>
+        </h1>
         <div class="feature-body text-layout">
           <div class="bubble incoming">Wife: Dinner at 6?</div>
           <div class="bubble outgoing">Yes, see you soon.</div>
-          <div class="bubble incoming">Doctor: Appointment reminder tomorrow.</div>
           <div class="compose-row">
             <input type="text" value="Type message..." readonly aria-label="Compose message">
             <button type="button" class="send-btn">Send</button>
@@ -107,10 +124,18 @@
       </section>
 
       <section class="view feature-view" id="cameraView" aria-label="Camera screen">
-        <h1 class="feature-title">Camera</h1>
+        <h1 class="feature-title camera-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="6" y="18" width="52" height="34" rx="6"/>
+            <path d="M20 18l4-8h16l4 8"/>
+            <circle cx="32" cy="35" r="11"/>
+            <circle cx="32" cy="35" r="4"/>
+          </svg>
+          <span>Camera</span>
+        </h1>
         <div class="feature-body camera-layout">
           <div class="viewfinder">
-            <div class="focus-box"></div>
+<!--            <div class="focus-cross" aria-hidden="true"></div>-->
           </div>
           <div class="camera-controls">
             <button type="button" class="camera-btn">Take Photo</button>
@@ -120,30 +145,60 @@
       </section>
 
       <section class="view feature-view" id="transportView" aria-label="Transportation screen">
-        <h1 class="feature-title">Transportation</h1>
+        <h1 class="feature-title transport-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="10" y="10" width="44" height="34" rx="7"/>
+            <rect x="16" y="16" width="12" height="9"/>
+            <rect x="36" y="16" width="12" height="9"/>
+            <line x1="10" y1="44" x2="54" y2="44"/>
+            <circle cx="20" cy="51" r="5"/>
+            <circle cx="44" cy="51" r="5"/>
+          </svg>
+          <span>Let's Go Go Go!</span>
+        </h1>
         <div class="feature-body transport-layout">
-          <div class="mock-map">Map Preview</div>
+          <div class="mock-map">
+            <iframe
+              id="transportMapFrame"
+              title="Current location map preview"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=37.7749,-122.4194&z=13&output=embed"></iframe>
+            <div class="map-status" id="transportMapStatus">Locating current position...</div>
+          </div>
           <div class="ride-options">
-            <div class="ride-card"><strong>Bus</strong><span>5 min away</span></div>
-            <div class="ride-card"><strong>Taxi</strong><span>8 min away</span></div>
-            <div class="ride-card"><strong>Train</strong><span>12 min away</span></div>
+            <button type="button" class="ride-card ride-doc"><strong>To Doctor</strong></button>
+            <button type="button" class="ride-card ride-store"><strong>To Grocery Store</strong></button>
+            <button type="button" class="ride-card ride-park"><strong>To Park</strong></button>
+            <button type="button" class="ride-card ride-home"><strong>To Home</strong></button>
           </div>
         </div>
         <button class="back-btn" type="button" data-back>Main Menu</button>
       </section>
 
       <section class="view feature-view" id="activitiesView" aria-label="Activities screen">
-        <h1 class="feature-title">Activities</h1>
+        <h1 class="feature-title activities-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="10" y="12" width="44" height="40" rx="7"/>
+            <line x1="10" y1="24" x2="54" y2="24"/>
+            <line x1="21" y1="10" x2="21" y2="18"/>
+            <line x1="43" y1="10" x2="43" y2="18"/>
+            <circle cx="32" cy="39" r="9"/>
+            <line x1="32" y1="39" x2="32" y2="34"/>
+            <line x1="32" y1="39" x2="36" y2="42"/>
+          </svg>
+          <span>Activities</span>
+        </h1>
         <div class="feature-body activities-layout">
           <div class="activities-current">
-            <div class="digital-date" id="activitiesCurrentDate">04-15-2026</div>
-            <div class="digital-time" id="activitiesCurrentTime">09:41:00</div>
+            <div class="digital-time" id="activitiesCurrentTime">09:41</div>
+            <div class="digital-weekday" id="activitiesCurrentWeekday">Wednesday</div>
+            <div class="digital-date" id="activitiesCurrentDate">March 12, 2026</div>
           </div>
-          <div class="activities-next" id="nextActivityCountdown">Next: Appointment to Doc in 00h 00m 00s</div>
           <ul class="activity-list">
-            <li class="activity-item" data-activity-id="doc">
+            <li class="activity-item" data-activity-id="doctor">
               <span class="activity-time">09:30 AM</span>
-              <span class="activity-name">Appointment to Doc</span>
+              <span class="activity-name">Appointment to Doctor</span>
             </li>
             <li class="activity-item" data-activity-id="dinner">
               <span class="activity-time">06:00 PM</span>
@@ -159,10 +214,42 @@
       </section>
 
       <section class="view feature-view" id="helpView" aria-label="Help screen">
-        <h1 class="feature-title">Help</h1>
+        <h1 class="feature-title help-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="24"/>
+            <circle cx="32" cy="47" r="2"/>
+            <path d="M24 24a8 8 0 0 1 16 0c0 5-5 6-6 10h-4"/>
+            <line x1="14" y1="32" x2="20" y2="32"/>
+            <line x1="44" y1="32" x2="50" y2="32"/>
+          </svg>
+          <span>Help</span>
+        </h1>
         <div class="feature-body help-layout">
+          <button type="button" class="help-split-btn location-btn" id="locatedAt" data-open="locationView">Tell user where they are at, click through to see.</button>
           <button type="button" class="help-split-btn relative-btn" id="callRelativeBtn">Call Relative</button>
           <button type="button" class="help-split-btn emergency-btn" id="call911Btn">Emergency Services</button>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="locationView" aria-label="Where am I screen">
+        <h1 class="feature-title location-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 56s-16-13-16-28a16 16 0 1 1 32 0c0 15-16 28-16 28z"/>
+            <circle cx="32" cy="28" r="6"/>
+          </svg>
+          <span>Where Am I?</span>
+        </h1>
+        <div class="feature-body location-layout">
+          <div class="location-map-wrap">
+            <iframe
+              id="locationMapFrame"
+              title="Where am I map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=37.7749,-122.4194&z=14&output=embed"></iframe>
+          </div>
+          <p class="location-copy">You are near the park where you met your friend Chuck.</p>
         </div>
         <button class="back-btn" type="button" data-back>Main Menu</button>
       </section>
@@ -170,9 +257,11 @@
   </div>
 </div>
 
+<footer class="page-footer">copyright ©2026 brigham stevens all rights reserved</footer>
+
 <div class="feature-tooltip" id="featureTooltip" role="tooltip" aria-hidden="true">
   <div class="feature-tooltip-title" id="featureTooltipTitle">Feature</div>
-  <div class="feature-tooltip-body" id="featureTooltipBody">Feature idea placeholder text.</div>
+  <div class="feature-tooltip-body" id="featureTooltipBody"></div>
 </div>
 
 <script>
@@ -182,12 +271,14 @@
     const openButtons = document.querySelectorAll('[data-open]');
     const backButtons = document.querySelectorAll('[data-back]');
     const statusTime = document.getElementById('statusTime');
-    const activitiesButtonDate = document.getElementById('activitiesButtonDate');
-    const activitiesButtonTime = document.getElementById('activitiesButtonTime');
+    const activitiesCurrentWeekday = document.getElementById('activitiesCurrentWeekday');
     const activitiesCurrentDate = document.getElementById('activitiesCurrentDate');
     const activitiesCurrentTime = document.getElementById('activitiesCurrentTime');
-    const nextActivityCountdown = document.getElementById('nextActivityCountdown');
     const activityItems = Array.from(document.querySelectorAll('.activity-item'));
+    const transportMapFrame = document.getElementById('transportMapFrame');
+    const transportMapStatus = document.getElementById('transportMapStatus');
+    const locationMapFrame = document.getElementById('locationMapFrame');
+    const phoneShell = document.querySelector('.phone-shell');
     const featureTooltip = document.getElementById('featureTooltip');
     const featureTooltipTitle = document.getElementById('featureTooltipTitle');
     const featureTooltipBody = document.getElementById('featureTooltipBody');
@@ -195,8 +286,12 @@
     const call911Btn = document.getElementById('call911Btn');
     const miniCallButtons = document.querySelectorAll('.mini-call');
     let tooltipAnchor = null;
+    let tooltipShowTimer = null;
+    let transportMapReady = false;
+    let locationMapReady = false;
+    const tooltipDelayMs = 650;
     const dayActivities = [
-      { id: 'doc', label: 'Appointment to Doc', hour: 9, minute: 30 },
+      { id: 'doctor', label: 'Appointment to Doctor', hour: 9, minute: 30 },
       { id: 'dinner', label: 'Dinner', hour: 18, minute: 0 },
       { id: 'family', label: 'Call Family', hour: 20, minute: 30 }
     ];
@@ -205,7 +300,6 @@
       return date.toLocaleTimeString([], {
         hour: '2-digit',
         minute: '2-digit',
-        second: '2-digit',
         hour12: false
       });
     }
@@ -218,30 +312,18 @@
       });
     }
 
-    function formatNumericDate(date) {
-      return date.toLocaleDateString([], {
-        year: 'numeric',
-        month: '2-digit',
-        day: '2-digit'
-      }).replace(/\//g, '-');
-    }
-
-    function formatButtonTime(date) {
-      return date.toLocaleTimeString([], {
-        hour: 'numeric',
-        minute: '2-digit',
-        hour12: true
+    function formatWeekday(date) {
+      return date.toLocaleDateString('en-US', {
+        weekday: 'long'
       });
     }
 
-    function formatCountdown(milliseconds) {
-      const totalSeconds = Math.max(0, Math.floor(milliseconds / 1000));
-      const hours = Math.floor(totalSeconds / 3600);
-      const minutes = Math.floor((totalSeconds % 3600) / 60);
-      const seconds = totalSeconds % 60;
-      return String(hours).padStart(2, '0') + 'h ' +
-        String(minutes).padStart(2, '0') + 'm ' +
-        String(seconds).padStart(2, '0') + 's';
+    function formatMonthDayYear(date) {
+      return date.toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric'
+      });
     }
 
     function buildActivityTime(baseDate, activity) {
@@ -269,9 +351,72 @@
         };
       }
 
-      nextActivityCountdown.textContent = 'Next: ' + next.activity.label + ' in ' + formatCountdown(next.time - now);
       activityItems.forEach(function (item) {
         item.classList.toggle('next-activity', item.dataset.activityId === next.activity.id);
+      });
+    }
+
+    function setTransportMap(lat, lng, zoom) {
+      transportMapFrame.src = 'https://www.google.com/maps?q=' + lat + ',' + lng + '&z=' + zoom + '&output=embed';
+    }
+
+    function initializeTransportMap() {
+      if (transportMapReady || !transportMapFrame) {
+        return;
+      }
+
+      transportMapReady = true;
+      setTransportMap(37.7749, -122.4194, 13);
+
+      if (!navigator.geolocation) {
+        transportMapStatus.textContent = '';
+        return;
+      }
+
+      if (!window.isSecureContext) {
+        transportMapStatus.textContent = '';
+        return;
+      }
+
+      navigator.geolocation.getCurrentPosition(function (position) {
+        const latitude = position.coords.latitude.toFixed(6);
+        const longitude = position.coords.longitude.toFixed(6);
+        setTransportMap(latitude, longitude, 15);
+        transportMapStatus.textContent = 'Showing current location';
+      }, function () {
+        transportMapStatus.textContent = '';
+      }, {
+        enableHighAccuracy: true,
+        timeout: 10000,
+        maximumAge: 300000
+      });
+    }
+
+    function setLocationMap(lat, lng, zoom) {
+      locationMapFrame.src = 'https://www.google.com/maps?q=' + lat + ',' + lng + '&z=' + zoom + '&output=embed';
+    }
+
+    function initializeLocationMap() {
+      if (locationMapReady || !locationMapFrame) {
+        return;
+      }
+
+      locationMapReady = true;
+      setLocationMap(37.7749, -122.4194, 14);
+
+      if (!navigator.geolocation || !window.isSecureContext) {
+        return;
+      }
+
+      navigator.geolocation.getCurrentPosition(function (position) {
+        const latitude = position.coords.latitude.toFixed(6);
+        const longitude = position.coords.longitude.toFixed(6);
+        setLocationMap(latitude, longitude, 15);
+      }, function () {
+      }, {
+        enableHighAccuracy: true,
+        timeout: 10000,
+        maximumAge: 300000
       });
     }
 
@@ -281,15 +426,23 @@
       tooltipAnchor = button;
       featureTooltipTitle.textContent = title;
       featureTooltipBody.textContent = body;
-      featureTooltip.classList.remove('tooltip-point-up', 'tooltip-point-down');
+      featureTooltip.classList.remove('tooltip-point-left', 'tooltip-point-right');
       featureTooltip.classList.add('visible');
       featureTooltip.setAttribute('aria-hidden', 'false');
       positionFeatureTooltip(button);
     }
 
+    function queueFeatureTooltip(button) {
+      window.clearTimeout(tooltipShowTimer);
+      tooltipShowTimer = window.setTimeout(function () {
+        showFeatureTooltip(button);
+      }, tooltipDelayMs);
+    }
+
     function hideFeatureTooltip() {
+      window.clearTimeout(tooltipShowTimer);
       tooltipAnchor = null;
-      featureTooltip.classList.remove('visible', 'tooltip-point-up', 'tooltip-point-down');
+      featureTooltip.classList.remove('visible', 'tooltip-point-left', 'tooltip-point-right');
       featureTooltip.setAttribute('aria-hidden', 'true');
     }
 
@@ -299,25 +452,25 @@
       }
 
       const margin = 10;
-      const gap = 14;
+      const sideGap = 16;
       const rect = button.getBoundingClientRect();
       const bubbleRect = featureTooltip.getBoundingClientRect();
-      const maxLeft = Math.max(margin, window.innerWidth - bubbleRect.width - margin);
-      const centeredLeft = rect.left + (rect.width / 2) - (bubbleRect.width / 2);
-      const left = Math.min(maxLeft, Math.max(margin, centeredLeft));
-      const spaceAbove = rect.top - margin;
-      const spaceBelow = window.innerHeight - rect.bottom - margin;
-      const showAbove = spaceAbove >= bubbleRect.height + gap || spaceAbove >= spaceBelow;
-      let top = showAbove ? rect.top - bubbleRect.height - gap : rect.bottom + gap;
+      const shellRect = phoneShell ? phoneShell.getBoundingClientRect() : rect;
+      const canShowRight = shellRect.right + sideGap + bubbleRect.width <= window.innerWidth - margin;
+      const canShowLeft = shellRect.left - sideGap - bubbleRect.width >= margin;
+      const showRight = canShowRight || !canShowLeft;
+      let left = showRight ? shellRect.right + sideGap : shellRect.left - sideGap - bubbleRect.width;
+      let top = rect.top + (rect.height / 2) - (bubbleRect.height / 2);
 
+      left = Math.max(margin, Math.min(window.innerWidth - bubbleRect.width - margin, left));
       top = Math.max(margin, Math.min(window.innerHeight - bubbleRect.height - margin, top));
 
       featureTooltip.style.left = left + 'px';
       featureTooltip.style.top = top + 'px';
-      featureTooltip.classList.add(showAbove ? 'tooltip-point-down' : 'tooltip-point-up');
+      featureTooltip.classList.add(showRight ? 'tooltip-point-left' : 'tooltip-point-right');
 
-      const arrowOffset = Math.max(26, Math.min(bubbleRect.width - 26, rect.left + (rect.width / 2) - left));
-      featureTooltip.style.setProperty('--tooltip-arrow-left', arrowOffset + 'px');
+      const arrowTop = Math.max(20, Math.min(bubbleRect.height - 20, rect.top + (rect.height / 2) - top));
+      featureTooltip.style.setProperty('--tooltip-arrow-top', arrowTop + 'px');
     }
 
     function setActiveView(id) {
@@ -327,15 +480,20 @@
       if (id !== homeView.id) {
         hideFeatureTooltip();
       }
+      if (id === 'transportView') {
+        initializeTransportMap();
+      }
+      if (id === 'locationView') {
+        initializeLocationMap();
+      }
     }
 
     function updateTimes() {
       const now = new Date();
       statusTime.textContent = formatStatusTime(now);
-      activitiesButtonDate.textContent = formatNumericDate(now);
-      activitiesButtonTime.textContent = formatButtonTime(now);
-      activitiesCurrentDate.textContent = formatNumericDate(now);
+      activitiesCurrentWeekday.textContent = formatWeekday(now);
       activitiesCurrentTime.textContent = formatTime(now);
+      activitiesCurrentDate.textContent = formatMonthDayYear(now);
       updateNextActivity(now);
     }
 
@@ -345,11 +503,11 @@
         setActiveView(button.dataset.open);
       });
       button.addEventListener('mouseenter', function () {
-        showFeatureTooltip(button);
+        queueFeatureTooltip(button);
       });
       button.addEventListener('mouseleave', hideFeatureTooltip);
       button.addEventListener('focus', function () {
-        showFeatureTooltip(button);
+        queueFeatureTooltip(button);
       });
       button.addEventListener('blur', hideFeatureTooltip);
     });
