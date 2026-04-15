@@ -12,14 +12,14 @@
   <div class="phone-shell" role="application" aria-label="Mobile demo phone">
     <div class="status-bar">
       <span class="status-left" id="statusTime">9:41</span>
-      <span class="status-center">GoGoNet LTE</span>
+      <span class="status-center">GGNet LTE</span>
       <span class="status-right">Battery 100%</span>
     </div>
 
     <main class="screen-area">
       <section class="view active" id="homeView" aria-label="Main menu">
         <div class="menu-grid">
-          <button class="menu-btn activities-tone" type="button" data-open="activitiesView" aria-label="Open Activities" data-tooltip-title="Activities" data-tooltip-body="show the full day plan, highlight what is next, and keep a simple live countdown to stay on schedule.">
+          <button class="menu-btn activities-tone" type="button" data-open="activitiesView" aria-label="Open Activities" data-tooltip-title="Activities" data-tooltip-body="show the full day plan and highlight what is next.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
               <rect x="10" y="12" width="44" height="40" rx="7"/>
               <line x1="10" y1="24" x2="54" y2="24"/>
@@ -32,7 +32,7 @@
             <span>Activities</span>
           </button>
 
-          <button class="menu-btn transport-tone" type="button" data-open="transportView" aria-label="Open Transportation" data-tooltip-title="Transportation" data-tooltip-body="surface only the nearest ride options and the soonest arrival times for easier decisions.">
+          <button class="menu-btn transport-tone" type="button" data-open="transportView" aria-label="Open Transportation" data-tooltip-title="Transportation" data-tooltip-body="Wrapper around managed pre-planned destinations.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
               <rect x="10" y="10" width="44" height="34" rx="7"/>
               <rect x="16" y="16" width="12" height="9"/>
@@ -54,13 +54,15 @@
           </button>
 
           <button class="menu-btn phone-tone" type="button" data-open="phoneView" aria-label="Open Phone" data-tooltip-title="Phone" data-tooltip-body="one-tap calling for trusted contacts with extra-large controls and minimal steps. Nextel like Walkie Talkie mode available for family.">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
+            <svg viewBox="-8 -8 80 80" aria-hidden="true">
               <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
             </svg>
             <span>Talk</span>
           </button>
 
-          <button class="menu-btn text-tone" type="button" data-open="textView" aria-label="Open Text" data-tooltip-title="Text" data-tooltip-body="clear, short message threads with a very simple compose flow and readable conversation bubbles.">
+          <button class="menu-btn text-tone" type="button"
+                  data-open="textView" aria-label="Open Text" data-tooltip-title="Text"
+                  data-tooltip-body="SMS UI showing only approved contacts, and 2FA messages.">
             <svg viewBox="0 0 64 64" aria-hidden="true">
               <path d="M10 14h44c4 0 8 4 8 8v22c0 5-4 8-8 8H28L12 62V52h-2c-4 0-8-3-8-8V22c0-4 4-8 8-8z"/>
               <line x1="16" y1="26" x2="48" y2="26"/>
@@ -95,7 +97,7 @@
 
       <section class="view feature-view" id="phoneView" aria-label="Phone screen">
         <h1 class="feature-title phone-title">
-          <svg viewBox="0 0 64 64" aria-hidden="true">
+          <svg viewBox="-8 -8 80 80" aria-hidden="true">
             <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
           </svg>
           <span>Phone</span>
@@ -147,7 +149,7 @@
           <div class="viewfinder">
           </div>
           <div class="camera-controls">
-            <button type="button" class="camera-btn">Take Photo</button>
+            <button type="button" class="camera-btn">Send Photo</button>
           </div>
         </div>
         <button class="back-btn" type="button" data-back>Main Menu</button>
@@ -256,7 +258,7 @@
           </div>
           <ul class="activity-list">
             <li class="activity-item" data-activity-id="doctor">
-              <span class="activity-time">06:00 PM</span>
+              <span class="activity-time">10:30 AM</span>
               <span class="activity-name">Doctor</span>
             </li>
             <li class="activity-item" data-activity-id="family">
@@ -311,8 +313,6 @@
     </main>
   </div>
 </div>
-
-<footer class="page-footer">copyright ©2026 brigham stevens all rights reserved</footer>
 
 <div class="feature-tooltip" id="featureTooltip" role="tooltip" aria-hidden="true">
   <div class="feature-tooltip-title" id="featureTooltipTitle">Feature</div>
