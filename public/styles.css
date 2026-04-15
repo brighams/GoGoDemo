@@ -11,6 +11,7 @@
   --text-tone: #00a68c;
   --camera-tone: #bf3f66;
   --transport-tone: #f59e0b;
+  --need-tone: #6366f1;
   --activities-tone: #334155;
   --help-tone: #dc2626;
   --back-tone: #0f766e;
@@ -107,7 +108,7 @@ body {
   width: 100%;
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: repeat(6, minmax(0, 1fr));
+  grid-template-rows: repeat(7, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -195,6 +196,7 @@ body {
 .text-tone { background: linear-gradient(150deg, #16c2ab, #078d7a); }
 .camera-tone { background: linear-gradient(150deg, #d9577f, #a23052); }
 .transport-tone { background: linear-gradient(150deg, #f9b32f, #d88700); }
+.need-tone { background: linear-gradient(150deg, #818cf8, #4f46e5); }
 .activities-tone { background: linear-gradient(150deg, #4b5e76, #283548); }
 .help-tone { background: linear-gradient(150deg, #ef4444, #c72121); }
 
@@ -237,6 +239,7 @@ body {
 .text-title { background: linear-gradient(150deg, #16c2ab, #078d7a); }
 .camera-title { background: linear-gradient(150deg, #d9577f, #a23052); }
 .transport-title { background: linear-gradient(150deg, #f9b32f, #d88700); }
+.need-title { background: linear-gradient(150deg, #818cf8, #4f46e5); }
 .activities-title { background: linear-gradient(150deg, #4b5e76, #283548); }
 .help-title { background: linear-gradient(150deg, #ef4444, #c72121); }
 .location-title { background: linear-gradient(150deg, #4b5e76, #283548); }
@@ -250,6 +253,18 @@ body {
   background: #fff;
   padding: 10px;
   overflow: auto;
+}
+
+.feature-note-bar {
+  margin: 6px 0 0;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  padding: 7px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .back-btn {
@@ -272,14 +287,27 @@ body {
   gap: 8px;
 }
 
+
+.phone-talk-note {
+  margin: 0 0 10px;
+  border-radius: 10px;
+  border: 2px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1e3a8a;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
 .contact-list li {
   display: flex;
   justify-content: space-between;
   align-items: center;
   border: 2px solid var(--line);
   border-radius: 12px;
-  padding: 10px 12px;
-  font-size: 22px;
+  padding: 8px 10px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -288,9 +316,9 @@ body {
   border-radius: 10px;
   background: var(--phone-tone);
   color: #fff;
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 700;
-  padding: 8px 14px;
+  padding: 6px 10px;
 }
 
 .text-layout {
@@ -496,6 +524,55 @@ body {
   background: linear-gradient(145deg, #db2777, #be185d);
 }
 
+.need-layout {
+  display: grid;
+  gap: 8px;
+}
+
+.need-item {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-align: left;
+  box-shadow: 0 6px 12px rgba(15, 23, 42, 0.25);
+}
+
+.need-item svg {
+  width: 28px;
+  height: 28px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: 0 0 auto;
+}
+
+.need-item strong {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.need-groceries {
+  background: linear-gradient(145deg, #16a34a, #15803d);
+}
+
+.need-meal {
+  background: linear-gradient(145deg, #f97316, #ea580c);
+}
+
+.need-prescription {
+  background: linear-gradient(145deg, #2563eb, #1d4ed8);
+}
+
+.need-dog {
+  background: linear-gradient(145deg, #db2777, #be185d);
+}
+
 .activities-layout {
   display: grid;
   grid-template-rows: auto 1fr;
@@ -512,7 +589,7 @@ body {
 
 .digital-time {
   font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-  font-size: 62px;
+  font-size: 52px;
   font-weight: 800;
   line-height: 1;
   color: #f8fafc;
@@ -533,11 +610,11 @@ body {
 }
 
 .digital-weekday {
-  font-size: 24px;
+  font-size: 20px;
 }
 
 .digital-date {
-  font-size: 22px;
+  font-size: 18px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: clip;
@@ -548,7 +625,7 @@ body {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 8px;
+  gap: 6px;
 }
 
 .activity-item {
@@ -560,17 +637,17 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 12px;
+  padding: 8px 10px;
 }
 
 .activity-time {
   font-family: "Courier New", monospace;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .activity-name {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 700;
   text-align: right;
 }
@@ -604,7 +681,7 @@ body {
   box-shadow: inset 0 0 0 2px rgba(15, 23, 42, 0.35);
   color: #e2e8f0;
   letter-spacing: 0.2px;
-  font-size: 20px;
+  font-size: 34px;
   line-height: 1.2;
   white-space: normal;
   text-align: center;

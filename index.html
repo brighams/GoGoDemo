@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GoGo Phone Demo</title>
+  <link rel="icon" type="image/png" href="public/starkeeper-128-logo.png">
   <link rel="stylesheet" href="public/styles.css">
 </head>
 <body>
@@ -41,6 +42,15 @@
               <circle cx="44" cy="51" r="5"/>
             </svg>
             <span>Transportation</span>
+          </button>
+
+          <button class="menu-btn need-tone" type="button" data-open="needView" aria-label="Open I Need" data-tooltip-title="I Need..." data-tooltip-body="Quick help for everyday needs like groceries, delivery, prescriptions, and dog walking.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M16 18h32l-3 28H19L16 18z"/>
+              <path d="M24 24a8 8 0 0 1 16 0"/>
+              <line x1="14" y1="18" x2="50" y2="18"/>
+            </svg>
+            <span>I Need...</span>
           </button>
 
           <button class="menu-btn phone-tone" type="button" data-open="phoneView" aria-label="Open Phone" data-tooltip-title="Phone" data-tooltip-body="one-tap calling for trusted contacts with extra-large controls and minimal steps. Nextel like Walkie Talkie mode available for family.">
@@ -90,13 +100,13 @@
           </svg>
           <span>Phone</span>
         </h1>
+        <p class="feature-note-bar">Use Talk for walkie-talkie style voice pings AND phone calls. They can answer, call, or message back.</p>
         <div class="feature-body">
           <ul class="contact-list">
+            <li><span>Grandson</span><button type="button" class="mini-call" data-call="Son">Talk</button></li>
+            <li><span>Granddaughter</span><button type="button" class="mini-call" data-call="Daughter">Talk</button></li>
             <li><span>Wife</span><button type="button" class="mini-call" data-call="Wife">Talk</button></li>
-            <li><span>Son</span><button type="button" class="mini-call" data-call="Son">Talk</button></li>
-            <li><span>Daughter</span><button type="button" class="mini-call" data-call="Daughter">Talk</button></li>
-            <li><span>Friend</span><button type="button" class="mini-call" data-call="Friend">Call</button></li>
-            <li><span>Doctor</span><button type="button" class="mini-call" data-call="Doctor">Call</button></li>
+            <li><span>Friend Chuck</span><button type="button" class="mini-call" data-call="Friend">Call</button></li>
           </ul>
         </div>
         <button class="back-btn" type="button" data-back>Main Menu</button>
@@ -113,8 +123,8 @@
           <span>Text</span>
         </h1>
         <div class="feature-body text-layout">
-          <div class="bubble incoming">Wife: Dinner at 6?</div>
-          <div class="bubble outgoing">Yes, see you soon.</div>
+          <div class="bubble incoming">Grandaughter: How is your visit with Chuck?</div>
+          <div class="bubble outgoing">Very nice! We are playing chess in the park.</div>
           <div class="compose-row">
             <input type="text" value="Type message..." readonly aria-label="Compose message">
             <button type="button" class="send-btn">Send</button>
@@ -135,7 +145,6 @@
         </h1>
         <div class="feature-body camera-layout">
           <div class="viewfinder">
-<!--            <div class="focus-cross" aria-hidden="true"></div>-->
           </div>
           <div class="camera-controls">
             <button type="button" class="camera-btn">Take Photo</button>
@@ -176,6 +185,56 @@
         <button class="back-btn" type="button" data-back>Main Menu</button>
       </section>
 
+      <section class="view feature-view" id="needView" aria-label="I need screen">
+        <h1 class="feature-title need-title">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M16 18h32l-3 28H19L16 18z"/>
+            <path d="M24 24a8 8 0 0 1 16 0"/>
+            <line x1="14" y1="18" x2="50" y2="18"/>
+          </svg>
+          <span>I Need...</span>
+        </h1>
+        <div class="feature-body need-layout">
+          <button type="button" class="need-item need-groceries">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M10 16h8l4 24h30l4-18H20"/>
+              <circle cx="27" cy="48" r="4"/>
+              <circle cx="47" cy="48" r="4"/>
+              <path d="M29 18v-6M40 20v-8"/>
+            </svg>
+            <strong>Groceries</strong>
+          </button>
+          <button type="button" class="need-item need-meal">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="8" y="18" width="48" height="28" rx="6"/>
+              <line x1="20" y1="12" x2="20" y2="20"/>
+              <line x1="44" y1="12" x2="44" y2="20"/>
+              <path d="M20 30h24M20 36h18"/>
+            </svg>
+            <strong>Meal Delivery</strong>
+          </button>
+          <button type="button" class="need-item need-prescription">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="10" y="12" width="44" height="40" rx="8"/>
+              <line x1="22" y1="32" x2="42" y2="32"/>
+              <line x1="32" y1="22" x2="32" y2="42"/>
+            </svg>
+            <strong>Prescription</strong>
+          </button>
+          <button type="button" class="need-item need-dog">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M14 34c0-8 6-14 14-14h6c8 0 14 6 14 14v10H14V34z"/>
+              <circle cx="26" cy="30" r="2"/>
+              <circle cx="38" cy="30" r="2"/>
+              <path d="M30 36c1 2 3 3 5 3"/>
+              <path d="M18 22l-6-8M46 22l6-8"/>
+            </svg>
+            <strong>Dog Walking</strong>
+          </button>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
       <section class="view feature-view" id="activitiesView" aria-label="Activities screen">
         <h1 class="feature-title activities-title">
           <svg viewBox="0 0 64 64" aria-hidden="true">
@@ -197,12 +256,8 @@
           </div>
           <ul class="activity-list">
             <li class="activity-item" data-activity-id="doctor">
-              <span class="activity-time">09:30 AM</span>
-              <span class="activity-name">Appointment to Doctor</span>
-            </li>
-            <li class="activity-item" data-activity-id="dinner">
               <span class="activity-time">06:00 PM</span>
-              <span class="activity-name">Dinner</span>
+              <span class="activity-name">Doctor</span>
             </li>
             <li class="activity-item" data-activity-id="family">
               <span class="activity-time">08:30 PM</span>
@@ -225,7 +280,7 @@
           <span>Help</span>
         </h1>
         <div class="feature-body help-layout">
-          <button type="button" class="help-split-btn location-btn" id="locatedAt" data-open="locationView">Tell user where they are at, click through to see.</button>
+          <button type="button" class="help-split-btn location-btn" id="locatedAt" data-open="locationView">Where Am I?</button>
           <button type="button" class="help-split-btn relative-btn" id="callRelativeBtn">Call Relative</button>
           <button type="button" class="help-split-btn emergency-btn" id="call911Btn">Emergency Services</button>
         </div>
@@ -291,8 +346,7 @@
     let locationMapReady = false;
     const tooltipDelayMs = 650;
     const dayActivities = [
-      { id: 'doctor', label: 'Appointment to Doctor', hour: 9, minute: 30 },
-      { id: 'dinner', label: 'Dinner', hour: 18, minute: 0 },
+      { id: 'doctor', label: 'Doctor', hour: 10, minute: 0 },
       { id: 'family', label: 'Call Family', hour: 20, minute: 30 }
     ];
 
@@ -516,20 +570,6 @@
       button.addEventListener('click', function () {
         setActiveView(homeView.id);
       });
-    });
-
-    miniCallButtons.forEach(function (button) {
-      button.addEventListener('click', function () {
-        alert('Calling ' + button.dataset.call + ' (mock)');
-      });
-    });
-
-    callRelativeBtn.addEventListener('click', function () {
-      alert('Calling relative (mock)');
-    });
-
-    call911Btn.addEventListener('click', function () {
-      alert('Calling 911 Emergency Services (mock)');
     });
 
     window.addEventListener('resize', function () {
