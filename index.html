@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoGo Phone Demo</title>
+  <link rel="stylesheet" href="public/styles.css">
+</head>
+<body>
+<div class="demo-wrap">
+  <div class="phone-shell" role="application" aria-label="Mobile demo phone">
+    <div class="status-bar">
+      <span class="status-left" id="statusTime">9:41</span>
+      <span class="status-center">GoGoNet LTE</span>
+      <span class="status-right">Battery 100%</span>
+    </div>
+
+    <main class="screen-area">
+      <section class="view active" id="homeView" aria-label="Main menu">
+        <div class="menu-grid">
+          <button class="menu-btn activities-tone activities-home-btn" type="button" data-open="activitiesView" aria-label="Open Activities" data-tooltip-title="Activities" data-tooltip-body="Feature idea placeholder: show the full day plan, highlight what is next, and keep a simple live countdown to stay on schedule.">
+            <div class="activities-home-face">
+              <span class="activities-home-label">Activities</span>
+              <span class="activities-home-date" id="activitiesButtonDate">04-15-2026</span>
+              <span class="activities-home-time" id="activitiesButtonTime">9:41 AM</span>
+            </div>
+          </button>
+
+          <button class="menu-btn phone-tone" type="button" data-open="phoneView" aria-label="Open Phone" data-tooltip-title="Phone" data-tooltip-body="Feature idea placeholder: one-tap calling for trusted contacts with extra-large controls and minimal steps.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M16 14c4-4 10-4 14 0l4 4c3 3 3 8 0 11l-3 3c-1 1-1 3 0 4l12 12c1 1 3 1 4 0l3-3c3-3 8-3 11 0l4 4c4 4 4 10 0 14l-3 3c-5 5-13 6-19 3-10-5-20-13-28-22S2 30 7 20l3-3z"/>
+            </svg>
+            <span>Talk</span>
+          </button>
+
+          <button class="menu-btn text-tone" type="button" data-open="textView" aria-label="Open Text" data-tooltip-title="Text" data-tooltip-body="Feature idea placeholder: clear, short message threads with a very simple compose flow and readable conversation bubbles.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M10 14h44c4 0 8 4 8 8v22c0 5-4 8-8 8H28L12 62V52h-2c-4 0-8-3-8-8V22c0-4 4-8 8-8z"/>
+              <line x1="16" y1="26" x2="48" y2="26"/>
+              <line x1="16" y1="34" x2="44" y2="34"/>
+              <line x1="16" y1="42" x2="36" y2="42"/>
+            </svg>
+            <span>Message</span>
+          </button>
+
+          <button class="menu-btn camera-tone" type="button" data-open="cameraView" aria-label="Open Camera" data-tooltip-title="Camera" data-tooltip-body="Feature idea placeholder: quick photo capture mode with a large shutter and distraction-free framing.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="6" y="18" width="52" height="34" rx="6"/>
+              <path d="M20 18l4-8h16l4 8"/>
+              <circle cx="32" cy="35" r="11"/>
+              <circle cx="32" cy="35" r="4"/>
+            </svg>
+            <span>Camera</span>
+          </button>
+
+          <button class="menu-btn transport-tone" type="button" data-open="transportView" aria-label="Open Transportation" data-tooltip-title="Transportation" data-tooltip-body="Feature idea placeholder: surface only the nearest ride options and the soonest arrival times for easier decisions.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="10" y="10" width="44" height="34" rx="7"/>
+              <rect x="16" y="16" width="12" height="9"/>
+              <rect x="36" y="16" width="12" height="9"/>
+              <line x1="10" y1="44" x2="54" y2="44"/>
+              <circle cx="20" cy="51" r="5"/>
+              <circle cx="44" cy="51" r="5"/>
+            </svg>
+            <span>Transportation</span>
+          </button>
+
+          <button class="menu-btn help-tone" type="button" data-open="helpView" aria-label="Open Help" data-tooltip-title="Help" data-tooltip-body="Feature idea placeholder: split support into family contact and emergency response so users can act fast with confidence.">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="24"/>
+              <circle cx="32" cy="47" r="2"/>
+              <path d="M24 24a8 8 0 0 1 16 0c0 5-5 6-6 10h-4"/>
+              <line x1="14" y1="32" x2="20" y2="32"/>
+              <line x1="44" y1="32" x2="50" y2="32"/>
+            </svg>
+            <span>Help</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="view feature-view" id="phoneView" aria-label="Phone screen">
+        <h1 class="feature-title">Make Phone Call</h1>
+        <div class="feature-body">
+          <ul class="contact-list">
+            <li><span>Wife</span><button type="button" class="mini-call" data-call="Wife">Call</button></li>
+            <li><span>Son</span><button type="button" class="mini-call" data-call="Son">Call</button></li>
+            <li><span>Daughter</span><button type="button" class="mini-call" data-call="Daughter">Call</button></li>
+            <li><span>Friend</span><button type="button" class="mini-call" data-call="Daughter">Call</button></li>
+            <li><span>Doctor</span><button type="button" class="mini-call" data-call="Doctor">Call</button></li>
+          </ul>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="textView" aria-label="Text screen">
+        <h1 class="feature-title">Text Messages</h1>
+        <div class="feature-body text-layout">
+          <div class="bubble incoming">Wife: Dinner at 6?</div>
+          <div class="bubble outgoing">Yes, see you soon.</div>
+          <div class="bubble incoming">Doctor: Appointment reminder tomorrow.</div>
+          <div class="compose-row">
+            <input type="text" value="Type message..." readonly aria-label="Compose message">
+            <button type="button" class="send-btn">Send</button>
+          </div>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="cameraView" aria-label="Camera screen">
+        <h1 class="feature-title">Camera</h1>
+        <div class="feature-body camera-layout">
+          <div class="viewfinder">
+            <div class="focus-box"></div>
+          </div>
+          <div class="camera-controls">
+            <button type="button" class="camera-btn">Take Photo</button>
+          </div>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="transportView" aria-label="Transportation screen">
+        <h1 class="feature-title">Transportation</h1>
+        <div class="feature-body transport-layout">
+          <div class="mock-map">Map Preview</div>
+          <div class="ride-options">
+            <div class="ride-card"><strong>Bus</strong><span>5 min away</span></div>
+            <div class="ride-card"><strong>Taxi</strong><span>8 min away</span></div>
+            <div class="ride-card"><strong>Train</strong><span>12 min away</span></div>
+          </div>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="activitiesView" aria-label="Activities screen">
+        <h1 class="feature-title">Activities</h1>
+        <div class="feature-body activities-layout">
+          <div class="activities-current">
+            <div class="digital-date" id="activitiesCurrentDate">04-15-2026</div>
+            <div class="digital-time" id="activitiesCurrentTime">09:41:00</div>
+          </div>
+          <div class="activities-next" id="nextActivityCountdown">Next: Appointment to Doc in 00h 00m 00s</div>
+          <ul class="activity-list">
+            <li class="activity-item" data-activity-id="doc">
+              <span class="activity-time">09:30 AM</span>
+              <span class="activity-name">Appointment to Doc</span>
+            </li>
+            <li class="activity-item" data-activity-id="dinner">
+              <span class="activity-time">06:00 PM</span>
+              <span class="activity-name">Dinner</span>
+            </li>
+            <li class="activity-item" data-activity-id="family">
+              <span class="activity-time">08:30 PM</span>
+              <span class="activity-name">Call Family</span>
+            </li>
+          </ul>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+
+      <section class="view feature-view" id="helpView" aria-label="Help screen">
+        <h1 class="feature-title">Help</h1>
+        <div class="feature-body help-layout">
+          <button type="button" class="help-split-btn relative-btn" id="callRelativeBtn">Call Relative</button>
+          <button type="button" class="help-split-btn emergency-btn" id="call911Btn">Emergency Services</button>
+        </div>
+        <button class="back-btn" type="button" data-back>Main Menu</button>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div class="feature-tooltip" id="featureTooltip" role="tooltip" aria-hidden="true">
+  <div class="feature-tooltip-title" id="featureTooltipTitle">Feature</div>
+  <div class="feature-tooltip-body" id="featureTooltipBody">Feature idea placeholder text.</div>
+</div>
+
+<script>
+  (function () {
+    const views = Array.from(document.querySelectorAll('.view'));
+    const homeView = document.getElementById('homeView');
+    const openButtons = document.querySelectorAll('[data-open]');
+    const backButtons = document.querySelectorAll('[data-back]');
+    const statusTime = document.getElementById('statusTime');
+    const activitiesButtonDate = document.getElementById('activitiesButtonDate');
+    const activitiesButtonTime = document.getElementById('activitiesButtonTime');
+    const activitiesCurrentDate = document.getElementById('activitiesCurrentDate');
+    const activitiesCurrentTime = document.getElementById('activitiesCurrentTime');
+    const nextActivityCountdown = document.getElementById('nextActivityCountdown');
+    const activityItems = Array.from(document.querySelectorAll('.activity-item'));
+    const featureTooltip = document.getElementById('featureTooltip');
+    const featureTooltipTitle = document.getElementById('featureTooltipTitle');
+    const featureTooltipBody = document.getElementById('featureTooltipBody');
+    const callRelativeBtn = document.getElementById('callRelativeBtn');
+    const call911Btn = document.getElementById('call911Btn');
+    const miniCallButtons = document.querySelectorAll('.mini-call');
+    let tooltipAnchor = null;
+    const dayActivities = [
+      { id: 'doc', label: 'Appointment to Doc', hour: 9, minute: 30 },
+      { id: 'dinner', label: 'Dinner', hour: 18, minute: 0 },
+      { id: 'family', label: 'Call Family', hour: 20, minute: 30 }
+    ];
+
+    function formatTime(date) {
+      return date.toLocaleTimeString([], {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+      });
+    }
+
+    function formatStatusTime(date) {
+      return date.toLocaleTimeString([], {
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      });
+    }
+
+    function formatNumericDate(date) {
+      return date.toLocaleDateString([], {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).replace(/\//g, '-');
+    }
+
+    function formatButtonTime(date) {
+      return date.toLocaleTimeString([], {
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true
+      });
+    }
+
+    function formatCountdown(milliseconds) {
+      const totalSeconds = Math.max(0, Math.floor(milliseconds / 1000));
+      const hours = Math.floor(totalSeconds / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+      return String(hours).padStart(2, '0') + 'h ' +
+        String(minutes).padStart(2, '0') + 'm ' +
+        String(seconds).padStart(2, '0') + 's';
+    }
+
+    function buildActivityTime(baseDate, activity) {
+      const eventTime = new Date(baseDate);
+      eventTime.setHours(activity.hour, activity.minute, 0, 0);
+      return eventTime;
+    }
+
+    function updateNextActivity(now) {
+      let next = null;
+
+      dayActivities.forEach(function (activity) {
+        const eventTime = buildActivityTime(now, activity);
+        if (eventTime >= now && (!next || eventTime < next.time)) {
+          next = { activity: activity, time: eventTime };
+        }
+      });
+
+      if (!next) {
+        const tomorrow = new Date(now);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        next = {
+          activity: dayActivities[0],
+          time: buildActivityTime(tomorrow, dayActivities[0])
+        };
+      }
+
+      nextActivityCountdown.textContent = 'Next: ' + next.activity.label + ' in ' + formatCountdown(next.time - now);
+      activityItems.forEach(function (item) {
+        item.classList.toggle('next-activity', item.dataset.activityId === next.activity.id);
+      });
+    }
+
+    function showFeatureTooltip(button) {
+      const title = button.dataset.tooltipTitle || button.textContent.trim();
+      const body = button.dataset.tooltipBody || 'Feature idea placeholder.';
+      tooltipAnchor = button;
+      featureTooltipTitle.textContent = title;
+      featureTooltipBody.textContent = body;
+      featureTooltip.classList.remove('tooltip-point-up', 'tooltip-point-down');
+      featureTooltip.classList.add('visible');
+      featureTooltip.setAttribute('aria-hidden', 'false');
+      positionFeatureTooltip(button);
+    }
+
+    function hideFeatureTooltip() {
+      tooltipAnchor = null;
+      featureTooltip.classList.remove('visible', 'tooltip-point-up', 'tooltip-point-down');
+      featureTooltip.setAttribute('aria-hidden', 'true');
+    }
+
+    function positionFeatureTooltip(button) {
+      if (!button || !featureTooltip.classList.contains('visible')) {
+        return;
+      }
+
+      const margin = 10;
+      const gap = 14;
+      const rect = button.getBoundingClientRect();
+      const bubbleRect = featureTooltip.getBoundingClientRect();
+      const maxLeft = Math.max(margin, window.innerWidth - bubbleRect.width - margin);
+      const centeredLeft = rect.left + (rect.width / 2) - (bubbleRect.width / 2);
+      const left = Math.min(maxLeft, Math.max(margin, centeredLeft));
+      const spaceAbove = rect.top - margin;
+      const spaceBelow = window.innerHeight - rect.bottom - margin;
+      const showAbove = spaceAbove >= bubbleRect.height + gap || spaceAbove >= spaceBelow;
+      let top = showAbove ? rect.top - bubbleRect.height - gap : rect.bottom + gap;
+
+      top = Math.max(margin, Math.min(window.innerHeight - bubbleRect.height - margin, top));
+
+      featureTooltip.style.left = left + 'px';
+      featureTooltip.style.top = top + 'px';
+      featureTooltip.classList.add(showAbove ? 'tooltip-point-down' : 'tooltip-point-up');
+
+      const arrowOffset = Math.max(26, Math.min(bubbleRect.width - 26, rect.left + (rect.width / 2) - left));
+      featureTooltip.style.setProperty('--tooltip-arrow-left', arrowOffset + 'px');
+    }
+
+    function setActiveView(id) {
+      views.forEach(function (view) {
+        view.classList.toggle('active', view.id === id);
+      });
+      if (id !== homeView.id) {
+        hideFeatureTooltip();
+      }
+    }
+
+    function updateTimes() {
+      const now = new Date();
+      statusTime.textContent = formatStatusTime(now);
+      activitiesButtonDate.textContent = formatNumericDate(now);
+      activitiesButtonTime.textContent = formatButtonTime(now);
+      activitiesCurrentDate.textContent = formatNumericDate(now);
+      activitiesCurrentTime.textContent = formatTime(now);
+      updateNextActivity(now);
+    }
+
+    openButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        hideFeatureTooltip();
+        setActiveView(button.dataset.open);
+      });
+      button.addEventListener('mouseenter', function () {
+        showFeatureTooltip(button);
+      });
+      button.addEventListener('mouseleave', hideFeatureTooltip);
+      button.addEventListener('focus', function () {
+        showFeatureTooltip(button);
+      });
+      button.addEventListener('blur', hideFeatureTooltip);
+    });
+
+    backButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        setActiveView(homeView.id);
+      });
+    });
+
+    miniCallButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        alert('Calling ' + button.dataset.call + ' (mock)');
+      });
+    });
+
+    callRelativeBtn.addEventListener('click', function () {
+      alert('Calling relative (mock)');
+    });
+
+    call911Btn.addEventListener('click', function () {
+      alert('Calling 911 Emergency Services (mock)');
+    });
+
+    window.addEventListener('resize', function () {
+      if (tooltipAnchor) {
+        positionFeatureTooltip(tooltipAnchor);
+      }
+    });
+
+    updateTimes();
+    window.setInterval(updateTimes, 1000);
+  }());
+</script>
+</body>
+</html>
